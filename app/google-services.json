@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510242187833",
+    "project_id": "notestaker-452f5",
+    "storage_bucket": "notestaker-452f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510242187833:android:9f386dd98a7b90ef223be8",
+        "android_client_info": {
+          "package_name": "com.example.notestaker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzwq9KZK3pZLv4SvS_1A2rT2Wh6jX41uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
